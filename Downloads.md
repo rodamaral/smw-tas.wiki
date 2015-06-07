@@ -1,15 +1,17 @@
 Users are recommended to download the following standalones, according to their emulator and its version.
 
 ## Lsnes
-**rr2-beta23**: todo
+**[rr2-beta23](https://github.com/rodamaral/smw-tas/releases/download/v0.4.0/smw-lsnes-rr2.lua)**
 
 **[rr2-beta22](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-lsnes-rr2.lua)**
-**[rr1](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-lsnes-rr1.lua)**: 
+
+**[rr1](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-lsnes-rr1.lua)**
 
 ## BizHawk
-[1.9.0 or higher](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-bizhawk.lua)
+**[1.9.0 or higher](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-bizhawk.lua)**
 
 ## Snes9x-rr
-[1.51 or higher](TODO)
+**[1.51 or 1.52](https://github.com/rodamaral/smw-tas/releases/download/v0.4.0/smw-snes9x.lua)**
 
-Err:  features, like the
+## Extra scripts
+To use those, download the [repository zip](https://github.com/rodamaral/smw-tas/archive/master.zip).

@@ -9,6 +9,7 @@ Users are recommended to download the following standalones, according to their 
 
 ## BizHawk
 **[1.11.0 or higher](https://github.com/rodamaral/smw-tas/releases/download/v0.5.0/smw-bizhawk.zip)**
+
 **[1.9.0](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-bizhawk.lua)**
 
 ## Snes9x-rr

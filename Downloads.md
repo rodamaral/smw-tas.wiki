@@ -13,7 +13,7 @@ Users are recommended to download the following standalones, according to their 
 **[1.9.0](https://github.com/rodamaral/smw-tas/releases/download/v0.3.1/smw-bizhawk.lua)** (deprecated)
 
 ## Snes9x-rr
-**[1.43, 1.51 or 1.52](https://github.com/rodamaral/smw-tas/releases/download/v0.6.0/smw-snes9x.lua)**
+**[1.43 or 1.51](https://github.com/rodamaral/smw-tas/releases/download/v0.6.0/smw-snes9x.lua)**
 
 ## Extra scripts
 To use those, download the [repository zip](https://github.com/rodamaral/smw-tas/archive/master.zip).

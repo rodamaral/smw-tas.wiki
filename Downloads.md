@@ -1,3 +1,9 @@
+The main page has clear instructions on how to download the repository and how to use it.
+ 
+https://github.com/rodamaral/smw-tas#how-to-use
+
+## **THE FOLLOWING IS DEPRECATED.** (todo: remove it)
+
 Users are recommended to download the following standalones, according to their emulator and its version.
 
 ## Lsnes
